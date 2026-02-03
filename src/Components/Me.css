@@ -1,0 +1,93 @@
+.me-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100vh;
+    z-index: 2;
+    box-shadow: 0 4px 10px rgba(0,0,0,1);
+}
+.me-container .header {
+    background-color: #a2acf0;
+    border-top-left-radius: 5px;
+    border-top-right-radius: 5px;
+    width: 90%;
+    max-width: 500px;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 5px;
+    padding-right: 5px;
+    padding: 3px;
+}
+.me-container .header .square, .me-container .header .line {
+    font-size: 15px;
+    padding: 3px;
+}
+.me-container .header .icon {
+    font-size: 22px;
+    background-color: white;
+    border: 1px solid black;
+    box-shadow: 2px 2px 0 #aaa, inset 1px 1px 0 #fff;
+    cursor: pointer;
+}
+.me-container .content {
+    background-color: #d7dcfd;
+    padding: 20px;
+    width: 90%;
+    max-width: 500px;
+    border-bottom-left-radius: 5px;
+    border-bottom-right-radius: 5px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+.me-container .content p {
+    text-align: center;
+    line-height: 1.2;
+}
+.me-container .content div {
+    display: flex;
+    gap: 20px;
+}
+.me-container .content button {
+    padding: 5px 10px;
+    border: 2px solid #a2acf0;
+    background: linear-gradient(#d7dcfd, #c4c9f0);
+    box-shadow: 2px 2px 0 #aaa, inset 1px 1px 0 #fff;
+    cursor: pointer;
+    transition: transform 0.1s;
+}
+.me-container .content button:hover {
+    transform: translateY(-2px);
+    box-shadow: 4px 4px 0 #aaa, inset 1px 1px 0 #fff;
+}
+@media (min-width: 480px) {
+    .me-container .header {
+        padding: 5px;
+    }
+    .me-container .header .square, .me-container .header .line {
+        font-size: 20px;
+        padding: 5px;
+    }
+    .me-container .header .icon {
+        font-size: 28px;
+    }
+    .me-container .content {
+        gap: 15px;
+    }
+    .me-container .content p {
+        font-size: 18px;
+    }
+    .me-container .content button {
+        font-size: 18px;
+        padding: 8px 15px;
+        border: 3px solid #a2acf0;
+    }
+}

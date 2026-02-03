@@ -1,0 +1,79 @@
+.contact {
+    background-color: #d7dcfd;
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+}
+.contact h1 {
+    color: #FFF;
+    font-family: 'Press Start 2P';
+    font-size: 54px;
+    text-align: center;
+    line-height: 1.2;
+    text-shadow: 1px 1px 0 #000, -1px -1px 0 #000;
+}
+.contact form {
+    display: flex;
+    flex-direction: column;
+    padding: 10px;
+    background-color: #FFF;
+    border: 1px solid black;
+    width: 90%;
+    max-width: 500px;
+    gap: 10px;
+}
+.contact form div {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 10px;
+    border: 1px solid black;
+    padding: 5px;
+}
+.contact form div p {
+    font-size: 18px;
+}
+.contact form input, .contact form textarea {
+    border: none;
+    outline: none;
+    flex: 1;
+    font-size: 18px;
+}
+.contact form .subject {
+    align-items:flex-start;
+}
+.contact form .submit {
+    background-color: #c0c0c0;
+    color: black;
+    border-top: 3px solid white;
+    border-left: 3px solid white;
+    border-bottom: 3px solid #858585;
+    border-right: 3px solid #858585;
+    outline: 3px solid black;
+    font-size: 24px;
+    padding: 3px 28px;
+    cursor: pointer;
+    box-shadow: 2px 2px 0 #aaa, inset 1px 1px 0 #fff;
+}
+.contact form .status.success {
+    background-color: #CCFFCC;
+    color: #006600;
+    border: 1px solid #006600;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 12px;
+    padding: 6px;
+    margin: 8px auto;
+}
+.contact form .status.error {
+    background-color: #FFCCCC;
+    color: #990000;
+    border: 1px solid #990000;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 12px;
+    padding: 6px;
+    margin: 8px auto;
+}

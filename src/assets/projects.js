@@ -1,0 +1,13 @@
+import thedentist from './thedentist.png'
+import buildex from './buildex.png'
+import pinterest from './pinterest.png'
+import weather from './weather.png'
+import frontendmentor from './frontendmentor.png'
+
+export const projects = [
+    {id: 1, img: thedentist, repo: "https://github.com/Aya-hub77/TheDentist-Booking-Frontend", live: "https://the-dentist-booking-frontend.vercel.app", title: "Clinic Booking App", stack: ["React", "Node.js", "Express", "MongoDB", "Nodemailer", "CSS"], properties: ["Full booking system with email confirmations", "Admin dashboard with analytics and appointment management", "Session-based authentication for admin", "Data validation to prevent double bookings and past dates", "Content management for public info directly from admin panel"]},
+    {id: 2, img: buildex, repo: "https://github.com/Aya-hub77/Buildex-Portfolio", live: "https://buildex-sandy.vercel.app", title: "Buildex Landing Page", stack: ["React", "CSS", "Web3Forms"], properties: ["Fully functional landing page with contact form integration", "Accessibility-first design (screen reader & keyboard navigable)", "Mobile-first responsive layout", "Smooth UX touches like navbar background on scroll"]},
+    {id: 3, img: pinterest, repo: "https://github.com/Aya-hub77/Pinterest", live: "https://pinterest-aya.vercel.app", title: "Pinterest Clone", stack: ["React", "Node.js", "Express", "MongoDB", "Session Auth"], properties: ["Full authentication system with protected routes", "Create, view, and search pins with dynamic content", "Responsive layout mimicking desktop & mobile Pinterest", "Conditional rendering for sidebar windows / mobile pages", "Persistent user content and session management"]},
+    {id: 4, img: weather, repo: "https://github.com/Aya-hub77/Weather-app", live: "https://weather-app-sigma-inky-h9cz4zdii6.vercel.app", title: "Weather App", stack: ["React", "TypeScript", "Tailwind CSS", "Open Meteo API"], properties: ["Current, hourly, and daily forecasts with icons", "Default geolocation-based weather and city search", "API integration with multiple services for lat/lon conversions", "Responsive, mobile-first design", "Modern stack using TypeScript and Tailwind CSS"]},
+    {id: 5, img: frontendmentor, repo: "https://github.com/Aya-hub77/frontendmentor-challenge", live: "https://frontendmentor-challenge.vercel.app", title: "Figma to Code Challenge", stack: ["React", "CSS", "Figma"], properties: ["Converted Figma design into a fully responsive page", "Dynamic interactions: accordion on mobile, dropdown on desktop", "Pixel-perfect design implementation", "Demonstrates experience working with design files", "Clean, maintainable, and responsive layout"]},
+];
