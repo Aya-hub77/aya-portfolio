@@ -37,6 +37,9 @@
 .contact form div p {
     font-size: 18px;
 }
+.contact form div h3 {
+    white-space: nowrap;
+}
 .contact form input, .contact form textarea {
     border: none;
     outline: none;
